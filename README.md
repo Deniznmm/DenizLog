@@ -2,6 +2,13 @@
 
 # DenizLog
 
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+</p>
+
 A private Persian planner for Android. It brings daily tasks, long-term goals, language study, reading, training and money into one app, on the Persian calendar. It works offline and asks for no permissions.
 
 [![Preview of DenizLog](media/preview.gif)](media/DenizLog-demo.mp4)
